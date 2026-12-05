@@ -11,6 +11,11 @@ approve every item**, and then builds a weekly view, a downloadable calendar
 
 Built with **Streamlit · LangGraph · Claude (Anthropic API) · SQLite**.
 
+**▶️ Live demo: [school-comms-agent.streamlit.app](https://school-comms-agent.streamlit.app/)** —
+pick **"0. Busy week (all item types)"** from the sample dropdown and press
+**Process message**. (Free hosting: if the app is asleep, the wake-up takes
+~30 seconds.)
+
 ![Home](docs/01-home.jpg)
 
 ## The use case, end to end
