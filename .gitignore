@@ -1,0 +1,6 @@
+.venv/
+.streamlit/secrets.toml
+school_comms.db
+__pycache__/
+*.pyc
+.claude/
